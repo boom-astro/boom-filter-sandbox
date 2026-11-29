@@ -525,6 +525,7 @@ export async function classifyObject(
 export type NightlyStat = {
   date: string;
   ztf?: number;
+  ztf_private?: number;
   lsst?: number;
   decam?: number;
   winter?: number;
