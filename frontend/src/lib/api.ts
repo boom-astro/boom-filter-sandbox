@@ -528,6 +528,7 @@ export type NightlyStat = {
   lsst?: number;
   decam?: number;
   winter?: number;
+  askap?: number;
   windows?: Record<string, { start: string; end: string }>;
 };
 
